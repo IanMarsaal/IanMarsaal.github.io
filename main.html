@@ -1,81 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portofolio Saya</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <nav>
-        <div class="container">
-            <h1 class="logo">My<span>Portfolio</span></h1>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">Tentang</a></li>
-                <li><a href="#projects">Sertifikat
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
-        </div>
+      <div class="container">
+        <h1 class="logo">Porto<span>folio.</span></h1>
+        <ul>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#projects">Serfikat</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </div>
     </nav>
 
-    <header id="home">
-        <div class="hero-content">
-            <h2>Halo, Saya <span>Ian Marsal</span></h2>
-            <p>Seorang pemula dalam estensi jaringan komputer </p>
-            <a href="#projects" class="btn">Lihat Serfikat
-        </div>
+    <header>
+      <div class="container hero">
+        <h2>Halo, Saya <span>Ian Marsal</span></h2>
+        <p>Seorang mahasiswa yang mengekuni jaringan komputer.</p>
+        <a href="#contact" class="btn">Hubungi Saya</a>
+      </div>
     </header>
 
     <section id="about" class="container">
-        <div class="section-title">
-            <h2>Tentang Saya</h2>
-            <div class="underline"></div>
-        </div>
-        <p>Saya sangat senang dengan hal hal yang baru yang jarang di ketahui orang lain atau hal umum. saya juga suka dengan suatu yang harus di pikirkan secara kritis dan dan analsis, makanya saya ambil jaringan kompputer untuk memahami lebh dalam mengenai jaringan dalam sisitem komputer. 
+      <h3>Tentang Saya</h3>
+      <p>
+        Saya adalah seorang yang minat di sesuatu yang jarang orang lain ambil.
+        Saya juga suka dengan hal hal yang menarik untuk dibahas dan di
+        pelajari.
+      </p>
     </section>
 
-    <section id="projects" class="bg-light">
-        <div class="container">
-            <div class="section-title">
-                <h2>Sertifikat Saya
-                <div class="underline"></div>
-            </div>
-            <div class="project-grid">
-                <div class="card">
-                    <h3>Proyek Pertama</h3>
-                    <p>Deskripsi singkat tentang aplikasi atau website yang pernah Anda buat menggunakan HTML & CSS.</p>
-                </div>
-                <div class="card">
-                    <h3>Sertifikat</h3>
-                    <p>Membangun sistem otomasi sederhana atau desain antarmuka untuk platform tertentu.</p>
-                </div>
-                <div class="card">
-                    <h3>Proyek Ketiga</h3>
-                    <p>Eksperimen dengan desain responsif dan optimasi performa web.</p>
-                </div>
-            </div>
+    <!-- <section id="skills" class="bg-light">
+      <div class="container">
+        <h3>Keahlian</h3>
+        <div class="skills-grid">
+          <div class="skill-card">HTML & CSS</div>
+          <div class="skill-card">JavaScript</div>
+          <div class="skill-card">Java</div>
+          <div class="skill-card">Linux Administration</div>
         </div>
+      </div>
+    </section> -->
+
+    <section id="projects" class="container">
+      <h3>Sertifikat</h3>
+      <div class="project-grid">
+        <div class="project-item">
+          <h4>Sertifikat 1</h4>
+          <img src="" alt="" />
+          <p>Deskripsi singkat tentang proyek yang pernah kamu kerjakan.</p>
+        </div>
+        <div class="project-item">
+          <h4>Sertifikat 2</h4>
+          <p>Deskripsi singkat tentang proyek yang pernah kamu kerjakan.</p>
+        </div>
+        <div class="project-item">
+          <h4>Sertifikat 3</h4>
+          <p>Deskripsi singkat tentang proyek yang pernah kamu kerjakan.</p>
+        </div>
+      </div>
     </section>
 
-    <section id="contact" class="container">
-        <div class="section-title">
-            <h2>Kontak</h2>
-            <div class="underline"></div>
+    <footer id="contact">
+      <div class="container">
+        <h3>Sosial Media</h3>
+        <div class="socials">
+          <a href="#">LinkedIn</a> | <a href="#">GitHub</a> |
+          <a href="#">Instagram</a>
         </div>
-        <div class="contact-info">
-            <p>Mari terhubung dan berkolaborasi dalam proyek luar biasa!</p>
-            <p>Email: <strong>emailanda@example.com</strong></p>
-            <div class="socials">
-                <a href="#">LinkedIn</a> | <a href="#">GitHub</a>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Portofolio Saya. Dibuat dengan semangat.</p>
+        <p class="copy">&copy; 2026 Ian Marsal</p>
+      </div>
     </footer>
-
-</body>
+  </body>
 </html>
