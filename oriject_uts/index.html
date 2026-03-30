@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doucment</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h3>Selamat Datang Di Tabel Data Diri</h3>
+      </div>
+      <div class="isi-content">
+        <div class="format-nama">
+          <form id="format-nama" method="post">
+            <label for="Nama"> Ketik Nama Anda :</label><br />
+            <input type="text" name="Nama" id="Nama" /><br />
+            <label for="Umur"> Ketik Umur Anda :</label><br />
+            <input type="text" name="Umur" id="Umur" /><br />
+            <label for="Hobi"> Masukan Hobi Anda : </label><br />
+            <input type="text" name="Hobi" id="Hobi" /><br />
+            <button type="submit">Kirim</button>
+          </form>
+          <br />
+        </div>
+        <div class="format_table">
+          <table border="1">
+            <thead>
+              <tr>
+                <th>Nama</th>
+                <th>Umur</th>
+                <th>Hobi</th>
+              </tr>
+            </thead>
+            <tbody id="data_table"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="scripts.js"></script>
+  </body>
+</html>
